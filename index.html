@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>영재 탐구 산출물 아카이브</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --panel: #ffffff;
+      --text: #1f2a37;
+      --muted: #5b6573;
+      --line: #d9e1ea;
+      --accent: #2f6fed;
+      --accent-dark: #1f57c7;
+      --shadow: 0 14px 34px rgba(31, 42, 55, 0.08);
+      --radius: 24px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(180deg, #eef4ff 0%, var(--bg) 45%, #f8fbff 100%);
+      color: var(--text);
+      font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", Arial, sans-serif;
+      line-height: 1.65;
+    }
+
+    body {
+      min-height: 100vh;
+    }
+
+    .wrap {
+      width: min(1100px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 36px 0 56px;
+    }
+
+    .hero {
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid rgba(217, 225, 234, 0.9);
+      border-radius: 30px;
+      padding: 34px 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 28px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: #eaf1ff;
+      border-radius: 999px;
+      padding: 8px 14px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(2rem, 5vw, 3.4rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .hero p {
+      margin: 0;
+      font-size: clamp(1.05rem, 2.4vw, 1.3rem);
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .card-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .card h2 {
+      margin: 0;
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+    }
+
+    .tag {
+      flex-shrink: 0;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--accent-dark);
+      background: #edf3ff;
+      border: 1px solid #d7e4ff;
+      border-radius: 999px;
+      padding: 7px 12px;
+    }
+
+    .sections {
+      display: grid;
+      gap: 14px;
+    }
+
+    .item {
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 16px 16px 15px;
+      background: #fbfdff;
+    }
+
+    .item strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 1.03rem;
+      color: var(--accent-dark);
+    }
+
+    .item p {
+      margin: 0;
+      font-size: 1.08rem;
+      color: var(--text);
+    }
+
+    .actions {
+      margin-top: 2px;
+    }
+
+    .btn {
+      display: inline-block;
+      width: 100%;
+      text-align: center;
+      text-decoration: none;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 1.12rem;
+      font-weight: 800;
+      padding: 16px 18px;
+      border-radius: 16px;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn:hover,
+    .btn:focus {
+      background: var(--accent-dark);
+      transform: translateY(-1px);
+    }
+
+    .footer-note {
+      margin-top: 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    @media (max-width: 640px) {
+      .wrap {
+        width: min(100% - 20px, 1100px);
+        padding: 20px 0 36px;
+      }
+
+      .hero {
+        padding: 24px 18px;
+        border-radius: 24px;
+      }
+
+      .card {
+        padding: 18px;
+        border-radius: 22px;
+      }
+
+      .card-head {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .btn {
+        font-size: 1.06rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">영재 탐구 산출물 아카이브</div>
+      <h1>탐구의 질문과 생각의 흐름을 한눈에 살펴보는 대문 페이지</h1>
+      <p>아래 카드에서 각 산출물의 핵심 질문, 생각의 흔적, 그리고 아직 열려 있는 결론을 먼저 읽고, 버튼을 눌러 산출물을 바로 열어볼 수 있습니다.</p>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <div class="card-head">
+          <h2>사회 이동</h2>
+          <div class="tag">탐구 카드</div>
+        </div>
+
+        <div class="sections">
+          <div class="item">
+            <strong>탐구 질문</strong>
+            <p>사람이 살아가는 동안 사회적 위치는 얼마나 바뀔 수 있으며, 그 변화는 개인의 노력만으로 설명할 수 있을까?</p>
+          </div>
+
+          <div class="item">
+            <strong>사고 흔적</strong>
+            <p>세대 간 이동과 개인의 생애 이동을 나누어 생각해 보고, 교육 기회·가정 배경·지역 환경 같은 요소가 어떤 방식으로 영향을 주는지 사례 중심으로 정리해 보았다.</p>
+          </div>
+
+          <div class="item">
+            <strong>열린 결론</strong>
+            <p>사회 이동은 분명 가능하지만 모두에게 같은 출발선이 주어지는 것은 아니며, 공정한 기회를 넓히는 제도가 함께 마련될 때 더 의미 있는 변화가 일어날 수 있다고 보았다.</p>
+          </div>
+        </div>
+
+        <div class="actions">
+          <a href="society.html" target="_blank" rel="noopener" class="btn">산출물 열기</a>
+        </div>
+      </article>
+    </section>
+
+    <div class="footer-note">큰 글씨와 반응형 레이아웃으로 만든 탐구 산출물 소개 페이지입니다.</div>
+  </main>
+</body>
+</html>
